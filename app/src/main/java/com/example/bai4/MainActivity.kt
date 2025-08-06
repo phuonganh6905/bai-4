@@ -22,7 +22,6 @@ class MainActivity : AppCompatActivity() {
         txtWelcome = findViewById(R.id.txtWelcome)
         btnLogout = findViewById(R.id.btnLogout)
 
-        // Hiển thị email người dùng đang đăng nhập
         val currentUser = auth.currentUser
         if (currentUser != null) {
             txtWelcome.text = "Chào mừng, ${currentUser.email}"

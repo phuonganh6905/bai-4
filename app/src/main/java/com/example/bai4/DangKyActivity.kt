@@ -51,7 +51,5 @@ class DangKyActivity : AppCompatActivity() {
                     }
             }
         }
-
-        // Nếu bạn thêm ID cho dòng "Bạn đã có tài khoản? Đăng nhập tại đây", có thể gắn sự kiện click tại đây
     }
 }

@@ -9,7 +9,6 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Bai4">
 
-        <!-- Màn hình khởi động là Đăng Nhập -->
         <activity
             android:name="com.example.bai4.DangNhapActivity"
             android:exported="true">
@@ -18,8 +17,7 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
-        <!-- Các màn hình khác -->
+        
         <activity android:name="com.example.bai4.DangKyActivity" />
         <activity android:name="com.example.bai4.MainActivity" />
 

@@ -38,7 +38,6 @@ class DangNhapActivity : AppCompatActivity() {
                     .addOnCompleteListener { task ->
                         if (task.isSuccessful) {
                             Toast.makeText(this, "Đăng nhập thành công", Toast.LENGTH_SHORT).show()
-                            // Chuyển sang màn hình chính hoặc trang chủ
                         } else {
                             Toast.makeText(this, "Đăng nhập thất bại: ${task.exception?.message}", Toast.LENGTH_LONG).show()
                         }

@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- App -->
+
     <string name="app_name">Shopee App</string>
 
-    <!-- MainActivity -->
     <string name="welcome">Chào mừng!</string>
     <string name="logout">Đăng xuất</string>
 
-    <!-- DangNhapActivity -->
     <string name="login_title">Shopee</string>
     <string name="email">Email</string>
     <string name="password">Mật khẩu</string>
@@ -17,13 +15,11 @@
     <string name="login">Đăng nhập</string>
     <string name="no_account">Bạn chưa có tài khoản? Đăng ký tại đây</string>
 
-    <!-- DangKyActivity -->
     <string name="register">Đăng ký</string>
     <string name="username">Tên đăng nhập</string>
     <string name="username_hint">Nhập tên đăng nhập</string>
     <string name="already_have_account">Bạn đã có tài khoản? Đăng nhập tại đây</string>
 
-    <!-- Toast & Message -->
     <string name="login_success">Đăng nhập thành công</string>
     <string name="login_failed">Đăng nhập thất bại</string>
     <string name="register_success">Đăng ký thành công</string>
